@@ -1,0 +1,28 @@
+{
+  "name": "bit",
+  "version": "1.1.0",
+  "description": "Small utility to turn values and strings into bit (binary) representations.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "scripts": {
+    "test": "jest",
+    "build": "tsc -p ."
+  },
+  "license": "MIT",
+  "keywords": ["bit","binary","string","utils"],
+  "author": "horizonstudios",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/horizon-std/bitNPM.git"
+  },
+  "bugs": {
+    "url": "https://github.com/horizon-std/bitNPM/issues"
+  },
+  "readme": "",
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "jest": "^29.0.0",
+    "ts-jest": "^29.0.0",
+    "@types/jest": "^29.0.0"
+  }
+}
